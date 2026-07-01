@@ -1,0 +1,40 @@
+# React / Node
+todo-frontend/node_modules/
+todo-frontend/dist/
+todo-frontend/build/
+todo-frontend/.env
+todo-frontend/.env.local
+todo-frontend/.env.*.local
+
+# Spring Boot / Maven
+todo-backend/target/
+todo-backend/.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment Files
+.env
+.env.local
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/timing.properties
+
+# Misc
+coverage/
